@@ -4,6 +4,9 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   test:
     if: ${{ !contains( github.event.pull_request.labels.*.name, 'skip ci' ) }}
